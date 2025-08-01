@@ -10,14 +10,12 @@
     "strapi": "strapi",
     "deploy": "strapi deploy"
   },
-  "devDependencies": {
-    "@swc/core-win32-x64-msvc": "^1.13.2"
-  },
   "dependencies": {
     "@strapi/plugin-cloud": "4.25.23",
     "@strapi/plugin-i18n": "^4.25.23",
     "@strapi/plugin-users-permissions": "4.25.23",
     "@strapi/strapi": "4.25.23",
+    "@swc/core": "^1.13.3",
     "better-sqlite3": "8.6.0",
     "react": "^18.0.0",
     "react-dom": "^18.0.0",
