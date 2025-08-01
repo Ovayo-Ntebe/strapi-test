@@ -1,0 +1,25 @@
+{
+  "kind": "collectionType",
+  "collectionName": "global_settings",
+  "info": {
+    "singularName": "global-setting",
+    "pluralName": "global-settings",
+    "displayName": "GlobalSetting",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "siteTitle": {
+      "type": "string"
+    },
+    "headerTitle": {
+      "type": "string"
+    },
+    "headerSubtitle": {
+      "type": "text"
+    }
+  }
+}
